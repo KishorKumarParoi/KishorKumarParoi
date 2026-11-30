@@ -2,16 +2,25 @@
 
 # Kishor Kumar Paroi
 
-**Principal AI Systems Architect &middot; Forward Deployed AI Engineer (FDE) &middot; Founder @ [OmniChannel AI Solutions Ltd](https://aisoln.biz)**  
-*AI/Data Governance &amp; 99.99% SLOs &middot; Databricks Unity Gateway &middot; Hybrid RAG &amp; CyberSecurity &middot; Polyglot Microservices &amp; XOps*
+### *Most AI demos break the week real users arrive. I engineer the layers that don&rsquo;t.*
+
+**Principal AI Systems Architect &middot; Forward Deployed AI Engineer (FDE) &middot; Founder @ [OmniChannel AI Solutions Ltd](https://aisoln.biz)**
 
 <p align="center">
-  <a href="https://kishor.tech"><img src="https://img.shields.io/badge/Portfolio-kishor.tech-5B21B6?style=flat-square&logo=googlechrome&logoColor=white" alt="kishor.tech" /></a>
-  <a href="https://kishor.tech/resume.pdf"><img src="https://img.shields.io/badge/1--Page_Executive_Resume-PDF-065F46?style=flat-square&logo=adobeacrobatreader&logoColor=white" alt="1-Page Resume PDF" /></a>
-  <a href="https://kishor.tech/resume_single_column.pdf"><img src="https://img.shields.io/badge/2--Page_ATS_Resume-PDF-1E40AF?style=flat-square&logo=files&logoColor=white" alt="2-Page ATS Resume PDF" /></a>
-  <a href="https://omnivoice.chat"><img src="https://img.shields.io/badge/SaaS-omnivoice.chat_(10_Paid_Users)-0D9488?style=flat-square&logo=probot&logoColor=white" alt="omnivoice.chat" /></a>
+  <a href="https://kishor.tech"><img src="https://img.shields.io/badge/Main_Portfolio-kishor.tech-5B21B6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="kishor.tech" /></a>
+  <a href="https://kishor.tech/resume.pdf"><img src="https://img.shields.io/badge/1--Page_Principal_Resume-100_ATS_PDF-065F46?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="1-Page Resume PDF" /></a>
+  <a href="https://kishor.tech/resume_single_column.pdf"><img src="https://img.shields.io/badge/2--Page_Full_Technical_CV-100_ATS_PDF-1E40AF?style=for-the-badge&logo=files&logoColor=white" alt="2-Page ATS CV" /></a>
+  <a href="https://certificate.kishor.tech"><img src="https://img.shields.io/badge/34_Verified_Certificates-1%2C172.5h-D97706?style=for-the-badge&logo=udemy&logoColor=white" alt="34 Certificates" /></a>
+</p>
+
+<p align="center">
+  <a href="https://omnivoice.chat"><img src="https://img.shields.io/badge/Live_SaaS-omnivoice.chat_(10_Paid_Users)-0D9488?style=flat-square" alt="omnivoice.chat" /></a>
   <a href="https://aisoln.biz"><img src="https://img.shields.io/badge/Company-aisoln.biz-2563EB?style=flat-square" alt="aisoln.biz" /></a>
-  <a href="https://certificate.kishor.tech"><img src="https://img.shields.io/badge/34_Verified_Certificates-1%2C172.5h-D97706?style=flat-square&logo=udemy&logoColor=white" alt="34 Certificates" /></a>
+  <a href="https://koom.kishor.tech"><img src="https://img.shields.io/badge/Startup-koom.kishor.tech_(31_Users)-7C3AED?style=flat-square" alt="KoomAI" /></a>
+  <a href="https://macos.kishor.tech"><img src="https://img.shields.io/badge/Interactive_OS-macos.kishor.tech-B45309?style=flat-square" alt="macOS Portfolio" /></a>
+  <a href="https://3d.kishor.tech"><img src="https://img.shields.io/badge/3D_WebGL-3d.kishor.tech-6D28D9?style=flat-square" alt="3D Portfolio" /></a>
+  <a href="https://hacker.kishor.tech"><img src="https://img.shields.io/badge/Cyber_Cockpit-hacker.kishor.tech-047857?style=flat-square" alt="Hacker Portfolio" /></a>
+  <a href="https://pptx.kishor.tech"><img src="https://img.shields.io/badge/Architecture_Deck-pptx.kishor.tech-1D4ED8?style=flat-square" alt="Executive Deck" /></a>
 </p>
 
 <p align="center">
@@ -25,54 +34,72 @@
 
 ---
 
-### At a Glance
+## 1. What I Did &mdash; Shipped Proof, Not Prototypes
 
-- **Founder &amp; AI Systems Architect @ [OmniChannel AI Solutions Ltd](https://aisoln.biz):** Built and shipped **[omnivoice.chat](https://omnivoice.chat)** (**10 paying business users**) &mdash; a sub-500ms Voice &amp; Omnichannel AI Receptionist across PSTN, WebRTC, WhatsApp, Messenger, Instagram, and Telegram (`Vapi` + `Deepgram Nova-2` + `FastAPI` + `Cartesia Sonic-3.5` + `Neon PostgreSQL` + `Google Calendar v3` + `78 pytest cases`).
-- **Founder &amp; Principal Architect @ [KoomAI](https://koom.kishor.tech):** Built a unified **Electron.js desktop recorder (NVENC) + Chrome Manifest V3 extension + Next.js full-stack web workspace + Express API + AWS CI/CD &amp; CloudFront CDN** platform (**31 active users, ~\$500 earned, 1,000+ recorded video minutes**).
-- **Enterprise Track (4+ Years):** Forward Deployed AI Engineer at **phi0.ai** (Europe &mdash; 5 concurrent LangGraph agents at `99.4%` eval completion, `<35ms` Hybrid RAG semantic cache cutting hallucinations by `46%`), Data &amp; GPU Systems at **Samsung AI Core / Care Health** (`AWS EMR/PySpark` `-34%` compute, `H100 FlashAttention-2` `3.8x` throughput, `Kinesis/OpenTelemetry` `-52%` false positives), and Senior Full Stack Engineer at **kepi.ai** (`3 yrs 9 mos` &mdash; zero-downtime `AWS EKS` migration, `3x` throughput, `99.99%` availability SLO, `Istio mTLS` &amp; RBAC).
-- **Academic &amp; Algorithmic Pedigree:** **B.Sc. in CSE @ RUET** (`3.25 / 4.00`, National Merit Rank `483rd`) &middot; **ICPC Regionalist**, **Codeforces Blue** (`Rank 232 Div-2`), **5&#9733; CodeChef**, **Meta Hacker Cup Round 3**, **2,000+ DSA problems solved** &middot; **1st Place** Technobeast AI Agents Hackathon &middot; **7th Place** AI Security Hackathon.
+> **4+ years** across founder execution, European forward-deployed AI, healthcare Big Data/GPU pipelines, and cloud-native Kubernetes microservices &mdash; backed by **B.Sc. in CSE (RUET)** and **ICPC Regionalist** fundamentals.
 
----
-
-### Governance, SLOs, CyberSecurity &amp; XOps Standards
-
-| Pillar | Production Standards &amp; Tooling | Verified SLO / Benchmark |
+| Role &amp; Organization | What Was Built &amp; Shipped | Verified Outcome |
 | :--- | :--- | :--- |
-| **AI &amp; Data Governance** | Databricks Unity Catalog (row/column RBAC, lineage), Databricks AI Gateway &amp; Portkey routing, Delta Lake &amp; Apache Iceberg, dbt SCD-2, NIST AI RMF / SOC 2 / ISO 27001 | `100%` immutable tool audit trail |
-| **CyberSecurity &amp; Zero-Trust AI** | NVIDIA NeMo Guardrails, Microsoft PyRIT red-teaming, BotShield WAF, Istio mTLS, OAuth2/OIDC, PostgreSQL/Supabase RLS, KMS encryption, HMAC-SHA256 FastMCP HITL gates | `95%+` PyRIT attack block rate (`<30ms`) |
-| **DevOps &middot; MLOps &middot; DataOps &middot; FinOps &middot; AIOps** | AWS (EKS, EMR, CloudFront), GCP (GKE, Dataflow/Beam, BigQuery), Azure (ADLS Gen2, ADF, Synapse), Terraform, ArgoCD, MLflow, Feast, vLLM Multi-LoRA, OpenTelemetry, Grafana | `99.99%` K8s SLO &middot; `-42%` to `-68%` FinOps savings |
-| **Product &amp; Microservices Architecture** | PRD-to-ADR ownership, SLO error budgets, CQRS + Saga over Kafka/Redis, polyglot services (`Python FastAPI`, `Go Gin`, `Rust SIMD`, `TypeScript Next.js 16`, `C++/CUDA`) | `<480ms` Voice P95 &middot; `<0.5ms` Rust SIMD |
+| **Founder &amp; AI Systems Architect**<br>[OmniChannel AI Solutions Ltd](https://aisoln.biz) | Commercial B2B SaaS **[omnivoice.chat](https://omnivoice.chat)**: sub-500ms Voice &amp; 8-channel Receptionist (`Vapi`, `Deepgram Nova-2`, `FastAPI`, `Cartesia`, `Neon Postgres`, `Clerk RBAC`, 2-way `Google Calendar v3`, `78 pytest cases`) | **10 paid business users** &middot; zero double-bookings &middot; `<500ms` voice turns |
+| **Forward Deployed AI Engineer (FDE)**<br>phi0.ai *(Europe, Remote)* | 5 concurrent `LangGraph` tool-calling agents + governed **Hybrid RAG** (`HNSW + BM25 + FlashRank/Cohere`) + `NVIDIA NeMo Guardrails` &amp; K8s canary SLOs | **`99.4%`** eval completion &middot; **`-46%`** hallucinations &middot; **`<35ms`** semantic cache &middot; **`4x`** faster onboarding |
+| **Data &amp; AI Systems Intern**<br>Samsung AI Core / Care Health | `AWS S3 / EMR / Athena / PySpark` DataOps + `H100 FlashAttention-2` inference + `Kinesis / OpenTelemetry` claim anomaly AIOps | **`-34%`** FinOps run cost &middot; **`3.8x`** LLM throughput &middot; **`-52%`** false positives |
+| **Founder &amp; Principal Architect**<br>[KoomAI](https://koom.kishor.tech) | Unified **Electron.js (NVENC) + Chrome MV3 Extension + Next.js full-stack + Express API + AWS CI/CD &amp; CloudFront CDN** async video SaaS + Stripe | **31 active users** &middot; **~\$500 earned** &middot; **1,000+ video minutes** &middot; `<120ms` 60 FPS WebRTC |
+| **Senior Full Stack Engineer**<br>kepi.ai *(3 yrs 9 mos)* | Zero-downtime microservices migration to `AWS EKS` + LLM backend services + `Istio mTLS` &amp; fine-grained RBAC | **`3x`** throughput &middot; **`-48%`** p95 latency &middot; **`99.99%`** availability SLO &middot; **`-38%`** egress cost |
 
 ---
 
-### Selected Production Repositories &amp; Deployments
+## 2. How Your Business Profits When We Work Together
 
-| System | Architecture &amp; Scope | Links |
+Recruiters, VPs of Engineering, and Founders bring me in when AI needs to **protect margin, pass enterprise security review, and stay up at `99.99%`**:
+
+| Business Lever | What I Architect &amp; Deliver | Direct Business Impact |
 | :--- | :--- | :--- |
-| **OmniVoice.chat** | Sub-500ms Voice &amp; Omnichannel AI Receptionist (`10` paid users, Vapi, Deepgram, FastAPI, Cartesia, Neon Postgres, 2-way Calendar locks, 78 pytest cases) | [omnivoice.chat](https://omnivoice.chat) &middot; [Sandbox](https://ai-voice-receptionist.kishor.tech/vapi-call) &middot; [GitHub](https://github.com/KishorKumarParoi/omnichannel-ai) |
-| **KoomAI Ecosystem** | Electron.js NVENC desktop + Chrome MV3 extension + Next.js web + Express API + AWS CI/CD &amp; CloudFront (`31` users, `~$500` earned, `1,000+` mins) | [koom.kishor.tech](https://koom.kishor.tech) &middot; [Web](https://github.com/KishorKumarParoi/Koom-AI) &middot; [Desktop](https://github.com/KishorKumarParoi/Koom-ai-desktop) &middot; [Extension](https://github.com/KishorKumarParoi/Koom-AI-Chrome-Extension) |
-| **Zero-Trust AI Security &amp; RAG** | BotShield WAF + NVIDIA NeMo Guardrails (`95%+` PyRIT block), Portkey `<50ms` cache (`-42%` spend), FastMCP HITL gates &amp; RAGAS CI | [GitHub](https://github.com/KishorKumarParoi/AI_Security_Production_App) |
-| **Zomato Lakehouse &amp; CDC Feast** | `35M+` rows on Snowflake &amp; PySpark Delta Lake (`dbt SCD-2`), Debezium WAL CDC &rarr; Redis Feast (`<5ms`), `RPO <60s` failover &amp; dHash/OCR checks | [GitHub](https://github.com/KishorKumarParoi/zomato-analysis) |
-| **Nexus-AI Multi-Cloud Mesh** | AWS S3 + GCP GCS + Azure ADLS Gen2 (`18M+` events `<250ms`), Go 1.22 gateway, FastAPI LangGraph NL2SQL/AIOps core, Next.js 16 SSE &amp; Terraform | [GitHub](https://github.com/KishorKumarParoi/Nexus_AI) |
-| **Hybrid Retrieval &amp; Multi-LoRA vLLM** | Go gateway + Rust SIMD scoring (`<0.5ms`, `50x` speedup), RRF (`NDCG@10=0.94`), Kafka KEDA autoscaling &amp; 4-bit AWQ vLLM Multi-LoRA (`-68%` GPU) | [GitHub](https://github.com/KishorKumarParoi/Hybrid-Anime-Recommender) |
-| **CUDA FlashAttention-2/3 &amp; 4D Trainer** | From-scratch CUDA Tiled Online Softmax &amp; Split-KV (`8x` faster decode, 39 test suites) + LLaMA-3 TP/1F1B PP/ZeRO-3/Ring Attention (`49.07%` MFU) | [CUDA](https://github.com/KishorKumarParoi/cuda-attention-kernel) &middot; [4D Train](https://github.com/KishorKumarParoi/distributed-llm-training) |
-| **Nimbus 5-Agent Live Voice Suite** | 5 live `<400ms` LiveKit WebRTC voice agents (Sales, Meeting, Research, Schedule, Desktop) + Voice Lab RAG vs. context latency profiler | [nimbus.kishor.tech](https://nimbus.kishor.tech) &middot; [Suite](https://github.com/KishorKumarParoi/nimbus-voice-agents-suite) &middot; [Lab](https://github.com/KishorKumarParoi/voice-ai-agent-lab) |
-| **Industrial GKE MLOps &amp; Databricks ETL** | Rust/Go OPC-UA (`50K tags/s`) + TensorRT INT8 (`<8.2ms`) ArgoCD GitOps + Azure Databricks/ADF/Synapse Medallion ETL &amp; AutoCut-AI (`<45s` NVENC) | [Industrial AI](https://github.com/KishorKumarParoi/smart-manufacturing) &middot; [Databricks ETL](https://github.com/KishorKumarParoi/Advanced_ETL_Project) &middot; [AutoCut](https://github.com/KishorKumarParoi/autocut-ai) |
+| **Capture 24/7 Revenue** | Sub-500ms bilingual Voice AI &amp; WhatsApp/omnichannel concierges with atomic CRM &amp; calendar booking | Converts missed after-hours calls and leads into booked revenue automatically |
+| **Slash Cloud &amp; LLM Burn** | `<35ms–50ms` semantic caches, 4-bit AWQ `vLLM Multi-LoRA` multiplexing, `dbt`/Delta compaction &amp; FinOps K8s tuning | Cuts inference, GPU &amp; warehouse spend by **`34%–68%`** directly protecting gross margin |
+| **Unblock Enterprise Security Deals** | **Databricks Unity Catalog** row/column RBAC, **AI Gateway** policy routing, `NeMo Guardrails` (`95%+` PyRIT block), `Istio mTLS`, `KMS` &amp; `FastMCP HITL` gates | Eliminates prompt-injection/PII risk and accelerates SOC 2 / ISO 27001 / NIST AI RMF sign-off |
+| **Ship Faster with Fewer Incidents** | Single-owner execution from PRD &amp; ADRs to `Terraform`/`ArgoCD` GitOps, `OpenTelemetry` SLOs &amp; characterization tests | Shrinks deploy cycles from hours to minutes while defending a **`99.99%`** uptime error budget |
 
 ---
 
-### Interactive Portfolio Ecosystem
+## 3. What I Provide &mdash; Principal Technical Scope
 
-- **[kishor.tech](https://kishor.tech)** &mdash; Minimal Executive &amp; Recruiter Dossier (Main Site)
-- **[aisoln.biz](https://aisoln.biz)** &amp; **[omnivoice.chat](https://omnivoice.chat)** &mdash; OmniChannel AI Solutions Ltd &amp; Commercial Voice AI SaaS
-- **[macos.kishor.tech](https://macos.kishor.tech)** &mdash; Interactive macOS Sequoia Browser Desktop OS
-- **[3d.kishor.tech](https://3d.kishor.tech)** &mdash; Real-Time 3D WebGL Spatial Portfolio
-- **[hacker.kishor.tech](https://hacker.kishor.tech)** &mdash; CyberSecurity &amp; Systems Telemetry Cockpit
-- **[certificate.kishor.tech](https://certificate.kishor.tech)** &mdash; Searchable Vault of **34 Verified Engineering Certificates (1,172.5 Hours)**
-- **[pptx.kishor.tech](https://pptx.kishor.tech)** &mdash; Principal Architecture Executive Deck
+- **AI, Voice &amp; Multi-Agent Engineering:** `PyTorch`, `vLLM`, `LangGraph`, `FastMCP`, Hybrid RAG (`BM25 + HNSW + FlashRank + Cohere`), `Vapi`, `LiveKit WebRTC`, `Deepgram Nova-2`, `ElevenLabs`, `Cartesia`, `Whisper`, `QLoRA/RSLoRA`, `CUDA FlashAttention-2/3`.
+- **AI / Data Governance &amp; CyberSecurity:** `Databricks Unity Catalog` &amp; `AI Gateway`, `NVIDIA NeMo Guardrails`, `Microsoft PyRIT`, `BotShield WAF`, `Istio mTLS`, `OAuth2/OIDC`, `PostgreSQL / Supabase RLS`, `KMS`, `HMAC-SHA256`, `RAGAS CI`.
+- **Big Data, Lakehouse &amp; Full-Spectrum XOps:** `PySpark`, `Databricks`, `Snowflake`, `BigQuery`, `Delta Lake`, `Apache Iceberg`, `Google Dataflow (Beam)`, `dbt Core SCD-2`, `Kafka`, `Debezium WAL CDC`, `Airflow`, `Redis Feast (<5ms)`, `AWS` (`EKS`, `EMR`, `CloudFront`), `GCP` (`GKE`), `Azure` (`ADF`, `Synapse`), `Kubernetes`, `Terraform`, `ArgoCD`, `MLflow`, `OpenTelemetry`.
+- **Full-Stack Polyglot Microservices:** `Python (FastAPI)`, `Go (Gin)`, `Rust (Actix/SIMD)`, `TypeScript`, `Next.js 16`, `Electron.js`, `Chrome MV3`, `CQRS` &amp; `Saga`, `SOLID LLD`.
+
+---
+
+## 4. Flagship Open-Source &amp; Live Systems
+
+| System | Engineering Highlight | Live / Code |
+| :--- | :--- | :--- |
+| **OmniVoice.chat** | `<500ms` Voice &amp; 8-channel SaaS (`10` paid users, atomic Google Calendar locks, 78 pytest cases) | [omnivoice.chat](https://omnivoice.chat) &middot; [GitHub](https://github.com/KishorKumarParoi/omnichannel-ai) |
+| **KoomAI Suite** | Electron.js + Chrome MV3 + Next.js + AWS CI/CD + CloudFront (`31` users, `~$500`, `1,000+` mins) | [koom.kishor.tech](https://koom.kishor.tech) &middot; [Web](https://github.com/KishorKumarParoi/Koom-AI) &middot; [Desktop](https://github.com/KishorKumarParoi/Koom-ai-desktop) |
+| **Zero-Trust AI Security &amp; RAG** | `95%+` PyRIT injection block (NeMo + WAF), `<50ms` cache (`-42%` spend), FastMCP HITL &amp; RAGAS | [GitHub](https://github.com/KishorKumarParoi/AI_Security_Production_App) |
+| **Zomato 35M-Row Lakehouse** | Snowflake + PySpark Delta Lake (`-42%` compute), Debezium CDC &rarr; `<5ms` Redis Feast, `RPO <60s` | [GitHub](https://github.com/KishorKumarParoi/zomato-analysis) |
+| **Nexus-AI Multi-Cloud Mesh** | AWS/GCP/Azure Lakehouse (`18M+` events `<250ms`), Go 1.22 + FastAPI + Next.js 16 SSE + Terraform | [GitHub](https://github.com/KishorKumarParoi/Nexus_AI) |
+| **Rust SIMD &amp; Multi-LoRA vLLM** | `<0.5ms` Rust SIMD (`50x` speedup), `NDCG@10=0.94`, 4-bit AWQ vLLM Multi-LoRA (`-68%` GPU) | [GitHub](https://github.com/KishorKumarParoi/Hybrid-Anime-Recommender) |
+| **CUDA FlashAttention &amp; 4D Trainer** | From-scratch CUDA Split-KV (`8x` faster decode, 39 tests) + LLaMA-3 4D trainer (`49.07%` MFU) | [CUDA](https://github.com/KishorKumarParoi/cuda-attention-kernel) &middot; [4D Train](https://github.com/KishorKumarParoi/distributed-llm-training) |
+| **Nimbus 5-Agent Live Voice Suite** | 5 live `<400ms` LiveKit WebRTC agents + FAISS RAG vs. direct-context Voice Latency Lab | [nimbus.kishor.tech](https://nimbus.kishor.tech) &middot; [Voice Lab](https://github.com/KishorKumarParoi/voice-ai-agent-lab) |
+
+<details>
+<summary><strong>Expand: Algorithms (ICPC Regionalist), Hackathons &amp; 34 Verified Certificates (1,172.5 Hours)</strong></summary>
+
+- **Competitive Programming:** **ICPC Regionalist**, **Codeforces Blue** (`Rank 232 Div-2`), **5-Star CodeChef**, **Meta Hacker Cup Round 3**, **2,000+ DSA problems solved**.
+- **Hackathons:** **1st Place** Technobeast AI Agents Hackathon (Qdrant negative embeddings &amp; trajectory matching) &middot; **7th Place** AI Security Hackathon (`97.2%` prompt-injection block at `<30ms`).
+- **Selected Verified Courses ([certificate.kishor.tech](https://certificate.kishor.tech)):** AI Security, Guardrails &amp; Gateways (`82h`, `UC-94de281b`) &middot; Big Data Engineering on GCP &amp; Azure (`74h`, `UC-93b7fd6f`) &middot; GCP K8s MLOps (`54.5h`, `UC-a00d9c6f`) &middot; Full-Stack AI DevOps (`40h`, `UC-beb313fa`) &middot; GCP Cloud Architect Track (`33.5h`, `UC-900276eb`) &middot; AI FDE Architect (`21.5h`, `UC-43d06745`) &middot; Apache Iceberg, Google Dataflow/Beam, DB Engineering (`31h`) &amp; Software Architecture / SOLID LLD.
+
+</details>
 
 ---
 
 <div align="center">
-  <sub>Available for Full-Time Senior/Staff/Principal AI &amp; Data Architecture Roles, Forward-Deployed Consulting, and Fixed-Milestone Engineering &mdash; <a href="mailto:kishor.ruet.cse@gmail.com">kishor.ruet.cse@gmail.com</a></sub>
+
+### Ready to Ship Production AI That Moves Revenue &amp; Margin?
+
+**Open for Senior / Staff / Principal AI &amp; Data Architecture Roles &middot; Forward-Deployed Consulting &middot; Fixed-Milestone Contracts**
+
+[Explore kishor.tech](https://kishor.tech) &nbsp;&middot;&nbsp; [Download 1-Page Principal Resume](https://kishor.tech/resume.pdf) &nbsp;&middot;&nbsp; [Book 15-Min Discovery Call](https://calendly.com/kishor-ruet-cse/15min) &nbsp;&middot;&nbsp; [Email Direct](mailto:kishor.ruet.cse@gmail.com)
+
 </div>

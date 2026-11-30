@@ -1,10 +1,14 @@
 <div align="center">
 
-# Kishor Kumar Paroi
+<!-- Animated Executive Gradient Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=175&section=header&text=Kishor%20Kumar%20Paroi&fontSize=40&fontAlignY=36&animation=twinkling&desc=Principal%20AI%20Systems%20Architect%20%E2%80%A2%20AI%20FDE%20%E2%80%A2%20Founder%20%40%20OmniChannel%20AI&descSize=15&descAlignY=63" width="100%" alt="Kishor Kumar Paroi Header" />
+
+<!-- Live Flashing Dynamic Designation Headline -->
+<a href="https://kishor.tech">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2600&pause=1100&color=00E5FF&center=true&vCenter=true&width=900&height=44&lines=Principal+AI+Systems+Architect+%7C+AI+FDE+%7C+Founder+%40+OmniChannel+AI+(aisoln.biz);OmniVoice.chat+(10+Paid+Business+Users)+%7C+Sub-500ms+Voice+AI+%26+Multi-Agent+Systems;Founder+%40+KoomAI+(Electron+%2B+Chrome+MV3+%2B+Next.js+%2B+AWS+CloudFront+%7C+31+Users);Databricks+Unity+Governance+%7C+Hybrid+RAG+%7C+Cyber+%26+AI+Security+%7C+99.99%25+SLOs;ICPC+Regionalist+%7C+Codeforces+Blue+(Rank+232)+%7C+5%E2%98%85+CodeChef+%7C+Meta+Hacker+Cup+R3" alt="Live Typing Designation Headline" />
+</a>
 
 ### *Most AI demos break the week real users arrive. I engineer the layers that don&rsquo;t.*
-
-**Principal AI Systems Architect &middot; Forward Deployed AI Engineer (FDE) &middot; Founder @ [OmniChannel AI Solutions Ltd](https://aisoln.biz)**
 
 <p align="center">
   <a href="https://kishor.tech"><img src="https://img.shields.io/badge/Main_Portfolio-kishor.tech-5B21B6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="kishor.tech" /></a>
@@ -43,7 +47,7 @@
 | **Founder &amp; AI Systems Architect**<br>[OmniChannel AI Solutions Ltd](https://aisoln.biz) | Commercial B2B SaaS **[omnivoice.chat](https://omnivoice.chat)**: sub-500ms Voice &amp; 8-channel Receptionist (`Vapi`, `Deepgram Nova-2`, `FastAPI`, `Cartesia`, `Neon Postgres`, `Clerk RBAC`, 2-way `Google Calendar v3`, `78 pytest cases`) | **10 paid business users** &middot; zero double-bookings &middot; `<500ms` voice turns |
 | **Forward Deployed AI Engineer (FDE)**<br>phi0.ai *(Europe, Remote)* | 5 concurrent `LangGraph` tool-calling agents + governed **Hybrid RAG** (`HNSW + BM25 + FlashRank/Cohere`) + `NVIDIA NeMo Guardrails` &amp; K8s canary SLOs | **`99.4%`** eval completion &middot; **`-46%`** hallucinations &middot; **`<35ms`** semantic cache &middot; **`4x`** faster onboarding |
 | **Data &amp; AI Systems Intern**<br>Samsung AI Core / Care Health | `AWS S3 / EMR / Athena / PySpark` DataOps + `H100 FlashAttention-2` inference + `Kinesis / OpenTelemetry` claim anomaly AIOps | **`-34%`** FinOps run cost &middot; **`3.8x`** LLM throughput &middot; **`-52%`** false positives |
-| **Founder &amp; Principal Architect**<br>[KoomAI](https://koom.kishor.tech) | Unified **Electron.js (NVENC) + Chrome MV3 Extension + Next.js full-stack + Express API + AWS CI/CD &amp; CloudFront CDN** async video SaaS + Stripe | **31 active users** &middot; **~\$500 earned** &middot; **1,000+ video minutes** &middot; `<120ms` 60 FPS WebRTC |
+| **Founder &amp; Principal Architect**<br>[KoomAI](https://koom.kishor.tech) | Unified **Electron.js (NVENC) + Chrome MV3 Extension + Next.js full-stack + Express API + AWS CI/CD &amp; CloudFront CDN** async video SaaS + Stripe | **31 active users** &middot; **~$500 earned** &middot; **1,000+ video minutes** &middot; `<120ms` 60 FPS WebRTC |
 | **Senior Full Stack Engineer**<br>kepi.ai *(3 yrs 9 mos)* | Zero-downtime microservices migration to `AWS EKS` + LLM backend services + `Istio mTLS` &amp; fine-grained RBAC | **`3x`** throughput &middot; **`-48%`** p95 latency &middot; **`99.99%`** availability SLO &middot; **`-38%`** egress cost |
 
 ---
@@ -61,12 +65,40 @@ Recruiters, VPs of Engineering, and Founders bring me in when AI needs to **prot
 
 ---
 
-## 3. What I Provide &mdash; Principal Technical Scope
+## 3. What I Provide &mdash; Technical Arsenal &amp; Technology Stack
 
-- **AI, Voice &amp; Multi-Agent Engineering:** `PyTorch`, `vLLM`, `LangGraph`, `FastMCP`, Hybrid RAG (`BM25 + HNSW + FlashRank + Cohere`), `Vapi`, `LiveKit WebRTC`, `Deepgram Nova-2`, `ElevenLabs`, `Cartesia`, `Whisper`, `QLoRA/RSLoRA`, `CUDA FlashAttention-2/3`.
-- **AI / Data Governance &amp; CyberSecurity:** `Databricks Unity Catalog` &amp; `AI Gateway`, `NVIDIA NeMo Guardrails`, `Microsoft PyRIT`, `BotShield WAF`, `Istio mTLS`, `OAuth2/OIDC`, `PostgreSQL / Supabase RLS`, `KMS`, `HMAC-SHA256`, `RAGAS CI`.
-- **Big Data, Lakehouse &amp; Full-Spectrum XOps:** `PySpark`, `Databricks`, `Snowflake`, `BigQuery`, `Delta Lake`, `Apache Iceberg`, `Google Dataflow (Beam)`, `dbt Core SCD-2`, `Kafka`, `Debezium WAL CDC`, `Airflow`, `Redis Feast (<5ms)`, `AWS` (`EKS`, `EMR`, `CloudFront`), `GCP` (`GKE`), `Azure` (`ADF`, `Synapse`), `Kubernetes`, `Terraform`, `ArgoCD`, `MLflow`, `OpenTelemetry`.
-- **Full-Stack Polyglot Microservices:** `Python (FastAPI)`, `Go (Gin)`, `Rust (Actix/SIMD)`, `TypeScript`, `Next.js 16`, `Electron.js`, `Chrome MV3`, `CQRS` &amp; `Saga`, `SOLID LLD`.
+<table align="center" width="100%">
+  <tr>
+    <td width="26%" valign="top"><strong>Voice AI &amp; Multi-Agent LLMOps</strong></td>
+    <td>
+      <code>Vapi Squad</code> &bull; <code>LiveKit WebRTC</code> &bull; <code>Deepgram Nova-2</code> &bull; <code>Cartesia Sonic</code> &bull; <code>ElevenLabs</code> &bull; <code>Whisper</code> &bull; <code>vLLM Multi-LoRA</code> &bull; <code>CUDA FlashAttention-2/3</code> &bull; <code>DeepSpeed ZeRO-3</code> &bull; <code>LangGraph</code> &bull; <code>FastMCP</code> &bull; <code>Hybrid RAG (BM25 + HNSW + FlashRank/Cohere)</code> &bull; <code>RAGAS</code> &bull; <code>LangSmith / LangFuse</code>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><strong>AI Governance &amp; CyberSecurity</strong></td>
+    <td>
+      <code>Databricks Unity Catalog (RBAC/RLS)</code> &bull; <code>Databricks AI Gateway</code> &bull; <code>NVIDIA NeMo Guardrails</code> &bull; <code>Microsoft PyRIT</code> &bull; <code>BotShield WAF</code> &bull; <code>Istio mTLS</code> &bull; <code>OAuth2 / OIDC</code> &bull; <code>PostgreSQL RLS</code> &bull; <code>AWS KMS</code> &bull; <code>HMAC-SHA256</code> &bull; <code>SOC 2 / ISO 27001 / NIST AI RMF</code>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><strong>Big Data, Lakehouse &amp; DataOps</strong></td>
+    <td>
+      <code>PySpark</code> &bull; <code>Databricks</code> &bull; <code>Snowflake</code> &bull; <code>BigQuery</code> &bull; <code>Delta Lake</code> &bull; <code>Apache Iceberg</code> &bull; <code>Google Dataflow (Beam)</code> &bull; <code>dbt Core (SCD-2)</code> &bull; <code>Apache Kafka</code> &bull; <code>Debezium WAL CDC</code> &bull; <code>Airflow (Astro)</code> &bull; <code>Feast Redis (&lt;5ms)</code> &bull; <code>DuckDB</code> &bull; <code>Qdrant</code> &bull; <code>Neon Serverless Postgres</code>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><strong>Cloud, DevSecOps &amp; XOps</strong></td>
+    <td>
+      <code>AWS (EKS, EMR, SageMaker, CloudFront, S3)</code> &bull; <code>GCP (GKE, Vertex AI, BigQuery)</code> &bull; <code>Azure (ADF, Synapse, ADLS)</code> &bull; <code>Kubernetes</code> &bull; <code>Terraform IaC</code> &bull; <code>ArgoCD GitOps</code> &bull; <code>KServe</code> &bull; <code>MLflow</code> &bull; <code>Trivy</code> &bull; <code>Prometheus / Grafana / OpenTelemetry</code> &bull; <code>FinOps &amp; AIOps</code>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><strong>Polyglot Systems &amp; Full-Stack</strong></td>
+    <td>
+      <code>Python 3.12 (FastAPI)</code> &bull; <code>Go 1.24 (Gin)</code> &bull; <code>Rust 1.85 (Actix, SIMD)</code> &bull; <code>C++ / CUDA C</code> &bull; <code>TypeScript / Next.js 16</code> &bull; <code>React 19</code> &bull; <code>Electron.js (NVENC)</code> &bull; <code>Chrome MV3</code> &bull; <code>Three.js / GSAP</code> &bull; <code>WebRTC</code> &bull; <code>CQRS / Saga / SOLID LLD</code>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -94,6 +126,40 @@ Recruiters, VPs of Engineering, and Founders bring me in when AI needs to **prot
 
 ---
 
+## 5. Live Global System &amp; GitHub Telemetry
+
+<div align="center">
+  <a href="https://macos.kishor.tech/api/visitors?inc=true">
+    <img src="https://macos.kishor.tech/api/visitors?format=svg&inc=true" alt="Live Global System Telemetry — Verified Readers across kishor.tech ecosystem" width="94%" />
+  </a>
+</div>
+<br/>
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=KishorKumarParoi&theme=tokyonight&v=20261201" alt="GitHub Profile Details & Commit Graph" width="98%" />
+</div>
+<br/>
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=KishorKumarParoi&theme=tokyonight&v=20261201" alt="GitHub Stats" width="49%" />
+  <a href="https://macos.kishor.tech/api/github-streak?user=KishorKumarParoi&format=json">
+    <img src="https://macos.kishor.tech/api/github-streak?user=KishorKumarParoi&v=20261201" alt="Live GitHub Commit Streak (272+ Days)" width="49%" />
+  </a>
+</div>
+<br/>
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=KishorKumarParoi&theme=tokyonight&v=20261201" alt="Top Languages by Commit" width="49%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=KishorKumarParoi&theme=tokyonight&v=20261201" alt="Top Languages by Repo" width="49%" />
+</div>
+<br/>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=KishorKumarParoi&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Contribution Activity Graph" width="98%" />
+</div>
+
+---
+
 <div align="center">
 
 ### Ready to Ship Production AI That Moves Revenue &amp; Margin?
@@ -101,5 +167,7 @@ Recruiters, VPs of Engineering, and Founders bring me in when AI needs to **prot
 **Open for Senior / Staff / Principal AI &amp; Data Architecture Roles &middot; Forward-Deployed Consulting &middot; Fixed-Milestone Contracts**
 
 [Explore kishor.tech](https://kishor.tech) &nbsp;&middot;&nbsp; [Download 1-Page Principal Resume](https://kishor.tech/resume.pdf) &nbsp;&middot;&nbsp; [Book 15-Min Discovery Call](https://calendly.com/kishor-ruet-cse/15min) &nbsp;&middot;&nbsp; [Email Direct](mailto:kishor.ruet.cse@gmail.com)
+
+*Previous verbose profile revision is archived in branch [`legacy_v1`](https://github.com/KishorKumarParoi/KishorKumarParoi/tree/legacy_v1).*
 
 </div>

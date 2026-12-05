@@ -155,7 +155,7 @@ Recruiters, VPs of Engineering, and Founders bring me in when AI needs to **prot
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=KishorKumarParoi&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Contribution Activity Graph" width="98%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=KishorKumarParoi&theme=tokyo_night" alt="GitHub Contribution Activity Graph" width="98%" />
 </div>
 
 ---

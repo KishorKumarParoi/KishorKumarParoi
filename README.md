@@ -152,11 +152,6 @@ Recruiters, VPs of Engineering, and Founders bring me in when AI needs to **prot
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=KishorKumarParoi&theme=tokyonight&v=20261201" alt="Top Languages by Commit" width="49%" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=KishorKumarParoi&theme=tokyonight&v=20261201" alt="Top Languages by Repo" width="49%" />
 </div>
-<br/>
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=KishorKumarParoi&theme=tokyo_night" alt="GitHub Contribution Activity Graph" width="98%" />
-</div>
 
 ---
 
